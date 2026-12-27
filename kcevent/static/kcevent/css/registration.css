@@ -1,0 +1,10 @@
+@media screen and (max-width: 767px) {
+    /* Avoid iOS focus zoom without limiting pinch zoom or larger text. */
+    .formgrid-container select,
+    .formgrid-container input.form-control,
+    .formgrid-container textarea {
+        font-size: max(16px, 1em);
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+}
